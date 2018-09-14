@@ -4,9 +4,9 @@
 
 > $ choco install cmake
 
-## Clang
+## LLVM/Clang
 
-> $ brew install clang
+> $ brew install llvm
 
 > $ choco install llvm
 
