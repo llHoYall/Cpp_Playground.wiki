@@ -2,11 +2,13 @@
 
 > $ brew install cmake
 
+> $ sudo apt install -y cmake
+
 > $ choco install cmake
 
 ## LLVM/Clang
 
-> $ brew install llvm
+> $ sudo apt install -y clang
 
 > $ choco install llvm
 
