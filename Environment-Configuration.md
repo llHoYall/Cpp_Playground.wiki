@@ -54,26 +54,23 @@
 
 ```json
 {
-    "version": "0.1.0",
-    "command": "sh",
-    "isShellCommand": true,
-    "args": ["-c"],
-    "showOutput": "always",
-    "suppressTaskName": true,
-    "options": {
-        "cwd": "${workspaceRoot}/build"
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build: auto",
+      "type": "shell",
+      "options": {
+	"cwd": "${workspaceRoot}/playground/auto"
+      },
+      "command": "mkdir build && cd build && cmake .. && make",
+      "group": "build"
     },
-    "tasks": [
-        {
-            "taskName": "cmake",
-            "args": ["cmake -G 'Unix Makefiles' -DCMAKE_BUILD_TYPE=Debug .."]     
-        },
-        {
-            "taskName": "make",
-            "args": ["make -j 32"],
-            "isBuildCommand": true            
-        }
-    ]
+    {
+      "label": "clean",
+      "type": "shell",
+      "command": "rm -rf **/build"
+    }
+  ]
 }
 ```
 
