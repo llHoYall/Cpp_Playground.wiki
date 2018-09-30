@@ -78,15 +78,15 @@
 
 ```json
 {
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "name": "Debug",
-            "type": "lldb-mi",
-            "request": "launch",
-            "target": "./bin/<target_name>",
-            "cwd": "${workspaceRoot}"
-        }
-    ]
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug: auto",
+      "type": "lldb-mi",
+      "request": "launch",
+      "target": "auto",
+      "cwd": "${workspaceRoot}/playground/auto/build/"
+    }
+  ]
 }
 ```
