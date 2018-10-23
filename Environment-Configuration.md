@@ -1,16 +1,16 @@
 ## CMake
 
-> $ brew install cmake
+`$ brew install cmake`
 
-> $ sudo apt install -y cmake
+`$ sudo apt install -y cmake`
 
-> $ choco install cmake
+`$ choco install cmake`
 
 ## LLVM/Clang
 
-> $ sudo apt install -y clang
+`$ sudo apt install -y clang`
 
-> $ choco install llvm
+`$ choco install llvm`
 
 ## VSCode
 
@@ -18,21 +18,21 @@
 
 #### C/C++
 
-> ext install ms-vscode.cpptools
+`ext install ms-vscode.cpptools`
 
 #### CMake
 
-> ext install twxs.cmake
+`ext install twxs.cmake`
 
 #### Native Debug
 
-> ext install webfreak.debug
+`ext install webfreak.debug`
 
 LLDB를 사용하려면 lldb-mi가 path에 등록되어 있어야 한다.
 
 MAC OSX를 사용한다면, 다음과 같이 link를 만든다.
 
-> $ ln -s /Applications/Xcode.app/Contents/Developer/usr/bin/lldb-mi /usr/local/bin/lldb-mi
+`$ ln -s /Applications/Xcode.app/Contents/Developer/usr/bin/lldb-mi /usr/local/bin/lldb-mi`
 
 ### Configuration
 
